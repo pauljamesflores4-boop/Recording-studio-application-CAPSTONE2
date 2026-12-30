@@ -416,9 +416,9 @@ New Title [Ligaya] (Enter to keep):
 
 ## Author
 
-**<Your Full Name>**
+**<Paul James Flores>**
 Student, Programming (Java) NC III, Joysis Tech Voc Inc.
-GitHub: [@<your-github-username>](https://github.com/<your-github-username>)
+GitHub: [pauljamesflores4-boop>](https://github.com/pauljamesflores4-boop>)
 
 > 📝 **REPLACE:** your name, your GitHub username, and your batch or section if required. Credit your instructor or any resources you used (optional).
 
