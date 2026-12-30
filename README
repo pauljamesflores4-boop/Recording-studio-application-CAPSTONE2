@@ -1,0 +1,160 @@
+# Recording Studio Management System
+
+A Java-based console application designed to manage recording studio data, including artists, albums, songs, playlists, and user accounts. The system uses Java, JDBC, and MySQL to perform database operations and organize recording studio information.
+
+## Features
+
+### 1. User Account Management
+- User registration
+- User login and authentication
+- Password hashing using BCrypt
+
+### 2. Album Management
+- Add new albums
+- View album records
+- Update album information
+- Delete albums
+- Search albums
+- Archive and restore albums
+
+### 3. Song Management
+- Add new songs
+- View song records
+- Update song information
+- Delete songs
+- Search songs
+- Archive and restore songs
+
+### 4. Playlist Management
+- Create playlists
+- View playlists
+- Update playlist information
+- Delete playlists
+- Add songs to playlists
+- Remove songs from playlists
+- View songs included in a playlist
+- Archive and restore playlists
+
+### 5. Database Management
+- MySQL database integration
+- JDBC-based database connectivity
+- PreparedStatement for parameterized SQL operations
+- ResultSet for retrieving database records
+- Transaction handling for selected database operations
+- Foreign key relationships and database constraints
+
+## Technologies Used
+
+| Technology | Purpose |
+|---|---|
+| Java | Main programming language |
+| Maven | Project and dependency management |
+| MySQL | Relational database |
+| JDBC | Database connectivity |
+| BCrypt | Password hashing |
+| IntelliJ IDEA | Development environment |
+| Git and GitHub | Version control |
+
+## Project Architecture
+
+The application follows a layered structure to separate responsibilities and make the code easier to maintain.
+
+```text
+RecordingStudioApplication/
+│
+├── src/
+│   └── main/
+│       ├── java/
+│       │   └── com/joysistvi/recordingapp/
+│       │       ├── App.java
+│       │       ├── cliview/
+│       │       ├── config/
+│       │       ├── model/
+│       │       ├── repository/
+│       │       └── service/
+│       │
+│       └── resources/
+│
+├── pom.xml
+├── Recording_studio.sql
+└── README.md
+```
+
+### Layer Responsibilities
+
+- **App** – Entry point of the application.
+- **CLI View** – Handles console-based user interaction, menus, and displayed information.
+- **Config** – Contains database connection configuration.
+- **Model** – Represents the application's data and entities.
+- **Repository** – Handles database queries and CRUD operations.
+- **Service** – Contains application logic and coordinates operations between the views and repositories.
+
+## Database Setup
+
+The application uses a MySQL database named:
+
+`recording_studio_db`
+
+### Instructions
+
+1. Install and run MySQL through XAMPP or another compatible MySQL server.
+2. Open phpMyAdmin.
+3. Create the database named `recording_studio_db`, if it does not already exist.
+4. Import the provided `Recording_studio.sql` file.
+5. Check the database connection settings in the project's configuration class.
+6. Make sure the MySQL username, password, and port match your local environment.
+
+## How to Run the Application
+
+### Prerequisites
+
+- Java Development Kit (JDK)
+- IntelliJ IDEA
+- Maven
+- MySQL Server
+
+### Steps
+
+1. Clone or download the project repository.
+2. Open the project in IntelliJ IDEA.
+3. Allow Maven to download and resolve the required dependencies.
+4. Start your MySQL server.
+5. Configure the database connection.
+6. Make sure the database has been created and the SQL file has been imported.
+7. Locate `App.java`.
+8. Run the `main()` method to start the application.
+
+## Database and Data Integrity
+
+The application uses relational database relationships to maintain consistency between records.
+
+For example, songs are associated with albums, while playlists can contain multiple songs through a playlist-song relationship table.
+
+The system also implements archive and restore functionality for supported records, allowing records to be temporarily excluded from active listings without immediately deleting their database entries.
+
+## Security
+
+- User passwords are hashed using BCrypt rather than stored as plain text.
+- PreparedStatement is used for parameterized database queries.
+- Database operations use JDBC resource management.
+
+## Future Enhancements
+
+Potential improvements for future versions include:
+
+- Developing a graphical user interface or web-based interface.
+- Adding dashboard and analytics features.
+- Improving user roles and access permissions.
+- Adding more advanced search and filtering options.
+- Implementing automated database backup and recovery.
+- Enhancing application validation and reporting.
+
+## Developer
+
+**Developed as a Java Programming project.**
+
+Built using Java, Maven, JDBC, and MySQL to demonstrate object-oriented programming, database connectivity, CRUD operations, and layered application architecture.
+
+---
+
+*Recording Studio Management System — Java Application*
